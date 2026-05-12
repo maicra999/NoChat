@@ -1,0 +1,9 @@
+[versions]
+spotless = "8.2.1"
+paper-api = "26.1.2.build.+"
+
+[libraries]
+paper-api = { group = "io.papermc.paper", name = "paper-api", version.ref = "paper-api" }
+
+[plugins]
+spotless = { id = "com.diffplug.spotless", version.ref = "spotless" }

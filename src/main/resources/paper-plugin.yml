@@ -1,0 +1,4 @@
+name: ${name}
+version: ${version}
+main: cc.maicra999.nochat.NoChat
+api-version: "26.1"
